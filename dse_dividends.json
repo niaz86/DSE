@@ -551,6 +551,12 @@
     "declared": "2026-10-28",
     "eps_annual": "0.42"
   },
+  "NTC": {
+    "bonus_stock_dividend": "0%",
+    "cash_dividend": "0%",
+    "declared": "2026-12-10",
+    "eps_annual": "-13.02"
+  },
   "NTLTUBES": {
     "bonus_stock_dividend": "0%",
     "cash_dividend": "0%",
